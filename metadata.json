@@ -1,0 +1,6 @@
+{
+  "name": "Password Manager",
+  "description": "Secure local password vault with master lock, password generator, strength analyzer, and category organization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
